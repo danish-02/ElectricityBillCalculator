@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Details"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#173B68"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <TextView
+            android:id="@+id/textBillDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bill details"
+            android:textSize="17sp"
+            android:textColor="#333333"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:lineSpacingExtra="12dp" />
+
+        <Button
+            android:id="@+id/btnEditBill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Bill"
+            android:backgroundTint="#2878C8"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnDeleteBill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Bill"
+            android:backgroundTint="#D94343"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnBackDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:backgroundTint="#526579"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</ScrollView>
