@@ -19,7 +19,7 @@ public class AboutActivity extends AppCompatActivity {
     Button btnBackAbout;
 
     String githubURL =
-            "https://github.com/YOUR_USERNAME/ElectricityBillCalculator";
+            "https://github.com/danish-02/ElectricityBillCalculator";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

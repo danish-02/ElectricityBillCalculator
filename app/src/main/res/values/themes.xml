@@ -3,7 +3,7 @@
 
     <!-- Base application theme -->
     <style name="Base.Theme.ElectricityBillCalculator"
-        parent="Theme.Material3.DayNight.NoActionBar">
+        parent="Theme.Material3.DayNight">
 
         <!-- Main colours -->
         <item name="colorPrimary">@color/primary</item>
